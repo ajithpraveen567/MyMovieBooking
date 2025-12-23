@@ -1,0 +1,109 @@
+.page {
+    min-height: 100vh;
+    padding-bottom: var(--spacing-xxl);
+}
+
+.title {
+    font-size: var(--font-size-xxl);
+    font-weight: var(--font-weight-bold);
+    margin: var(--spacing-xl) 0;
+    text-align: center;
+    color: var(--color-text-primary);
+}
+
+.ticketsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+.ticket {
+    background: white;
+    /* Tickets usually light or distinct */
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    display: flex;
+    position: relative;
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.3));
+    color: #333;
+    /* Dark text on white ticket */
+}
+
+/* Perforation effect */
+.ticket::before,
+.ticket::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 20px;
+    height: 20px;
+    background-color: var(--color-background);
+    border-radius: 50%;
+    transform: translateY(-50%);
+}
+
+.ticket::before {
+    left: -10px;
+}
+
+.ticket::after {
+    right: -10px;
+}
+
+.ticketLeft {
+    flex: 2;
+    padding: var(--spacing-md);
+    border-right: 2px dashed #ccc;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.ticketRight {
+    flex: 1;
+    padding: var(--spacing-md);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #f8f8f8;
+}
+
+.movieName {
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-lg);
+    margin-bottom: 4px;
+}
+
+.theatre {
+    font-size: var(--font-size-sm);
+    color: #666;
+    margin-bottom: var(--spacing-sm);
+}
+
+.details {
+    font-size: var(--font-size-sm);
+    display: flex;
+    justify-content: space-between;
+}
+
+.seats {
+    font-weight: var(--font-weight-medium);
+    margin-top: var(--spacing-sm);
+    font-size: var(--font-size-md);
+    color: var(--color-primary);
+}
+
+.qrCode {
+    width: 80px;
+    height: 80px;
+    background: #333;
+    margin-bottom: var(--spacing-sm);
+}
+
+.orderId {
+    font-size: 10px;
+    color: #888;
+    word-break: break-all;
+    text-align: center;
+}

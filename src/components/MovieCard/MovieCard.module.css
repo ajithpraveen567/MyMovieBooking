@@ -1,0 +1,48 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    background: transparent;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+.posterContainer {
+    width: 100%;
+    aspect-ratio: 2/3;
+    background: #333;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    margin-bottom: var(--spacing-sm);
+    position: relative;
+}
+
+.poster {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.details {
+    padding: 0 var(--spacing-xs);
+}
+
+.title {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text-primary);
+    margin-bottom: 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.genre {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+}
